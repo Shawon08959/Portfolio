@@ -63,7 +63,7 @@ function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-
 groups.forEach(group=>{
  const section=document.createElement("section");section.className="group";section.id=group.id;
  const head=document.createElement("div");head.className="group-head";
- head.innerHTML=<h2>${group.title}</h2><span>${group.items.length} design types</span>;section.appendChild(head);
+ head.innerHTML = <h2>${group.title}</h2><span>${group.items.length} design types</span>;
  group.items.forEach(item=>{
   const sub=document.createElement("div");sub.className="subsection";sub.id=slug(item);
   const h=document.createElement("h3");h.textContent=item;sub.appendChild(h);
